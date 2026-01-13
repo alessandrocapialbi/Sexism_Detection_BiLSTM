@@ -1,4 +1,4 @@
-# Assignment 1 – Sexism Detection (EXIST 2023 Task 2)
+# Sexism Detection with Bidirectional LSTM (EXIST 2023 Task 2)
 
 This project implements and evaluates neural and transformer-based models for sexism intention classification, following the EXIST 2023 Task 2 specification.
 
