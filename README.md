@@ -158,6 +158,14 @@ The report is provided in PDF format together with the notebook used for the exp
 
 ---
 
+## Contributors
+
+- [Ludovico Gorrieri](https://github.com/LuGorr)  
+- [Faezeh Sarlakifar](https://github.com/faezesarlakifar)  
+- [Giacomo Antonelli](https://github.com/IGieckI)  
+
+---
+
 ## Credits and Contacts
 
 Teaching Assistants:
